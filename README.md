@@ -4,6 +4,10 @@
 
 <p align="center"><img src="docs/popup.png" width="340" alt="Clipper popup: a Short script for an article about Kafka, split into hook, three points and call to action with timings, on-screen captions and hashtags"></p>
 
+<p align="center"><a href="https://github.com/HemashreeVI/byte-decoded-clipper/releases/latest"><img src="https://img.shields.io/badge/%E2%AC%87_Download-latest_release_(.zip)-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Download the latest release"></a></p>
+
+> **Install in 1 minute:** download the `.zip` from the [latest release](https://github.com/HemashreeVI/byte-decoded-clipper/releases/latest) → unzip it → open `chrome://extensions` → turn on **Developer mode** → **Load unpacked** → pick the unzipped folder.
+
 ## What you get
 
 - **Timed script:** hook (0:00–0:05) → 3 key points (to 0:50) → call to action (to 1:00).
